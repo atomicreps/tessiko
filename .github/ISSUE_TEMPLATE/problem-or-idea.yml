@@ -1,0 +1,21 @@
+name: Report a problem or an idea
+description: Something on tessiko.com does not work, or could be better.
+labels: ["website"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, or what is your idea?
+      description: For a problem, say what you did and what you saw. A screenshot helps.
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      placeholder: "https://tessiko.com/rome"
+  - type: input
+    id: device
+    attributes:
+      label: Phone or computer, and browser
+      placeholder: "iPhone 17, Safari"

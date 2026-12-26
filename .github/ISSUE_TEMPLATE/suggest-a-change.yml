@@ -1,0 +1,34 @@
+name: Suggest a change
+description: Something in a guide is wrong, out of date or missing.
+labels: ["guide"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Every fact in a guide has a source, so a suggestion needs one too. This form is public, so leave out private information. By sending it you agree that Tessiko may use your words in the guides under CC BY-SA 4.0.
+  - type: input
+    id: place
+    attributes:
+      label: City or place
+      placeholder: "Pantheon, Rome"
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      placeholder: "https://tessiko.com/rome/pantheon"
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change
+      description: For a mistake, copy the words that are wrong and write what is true. For something missing, write what a visitor should know or look for.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: How you know
+      description: A link to a source, or a photo of a sign with the date you took it. If you know it from living nearby, say so.
+    validations:
+      required: true

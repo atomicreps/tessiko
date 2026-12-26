@@ -1,0 +1,34 @@
+name: Suggest a city
+description: A city that should have a guide.
+labels: ["new city"]
+body:
+  - type: input
+    id: city
+    attributes:
+      label: City and country
+      placeholder: "Lisbon, Portugal"
+    validations:
+      required: true
+  - type: textarea
+    id: places
+    attributes:
+      label: Places a first-time visitor should see
+      description: About five, with one line on why each matters.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Good sources
+      description: Official pages, museums or books about the city.
+  - type: dropdown
+    id: help
+    attributes:
+      label: Do you want to help with this guide?
+      options:
+        - I am only suggesting the city
+        - I can check facts
+        - I can say how local names are pronounced
+        - I can help in several ways
+    validations:
+      required: true
